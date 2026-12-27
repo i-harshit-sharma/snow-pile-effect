@@ -1,0 +1,48 @@
+{
+  "name": "snow-pile-effect",
+  "version": "0.1.0",
+  "description": "Interactive snow that piles up on your HTML elements. Roll it into snowballs, throw them and watch them break. No dependencies, any framework.",
+  "keywords": [
+    "snow",
+    "snowfall",
+    "snowball",
+    "snow-effect",
+    "accumulation",
+    "interactive",
+    "physics",
+    "canvas",
+    "winter",
+    "christmas",
+    "animation",
+    "react",
+    "typescript"
+  ],
+  "license": "MIT",
+  "homepage": "https://i-harshit-sharma.github.io/snow-pile-effect/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/i-harshit-sharma/snow-pile-effect.git"
+  },
+  "bugs": "https://github.com/i-harshit-sharma/snow-pile-effect/issues",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test",
+    "demo": "npm run build && node demo/serve.js",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
+}
